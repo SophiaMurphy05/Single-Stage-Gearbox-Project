@@ -1,4 +1,4 @@
-# Gearbox Design Project
+# Gearbox Design Project - December 2026
 ### Mechanical Engineering | Machine Design | Wentworth Institute of Technology
 ![Final Gearbox Assembly](Final%20Design.jpg)
 
@@ -6,9 +6,183 @@
 
 This project involved the design and engineering analysis of a mechanical gearbox as part of a team based Machine Design course at Wentworth Institute of Technology.
 
-The objective was to design a single stage gearbox capable of transmitting power between two shafts while meeting specified speed, torque, loading, and mechanical design requirements.
+The objective was to design a single stage spur gearbox intended for use in small agricultural equipment, capable of transmitting power between two shafts while meeting specified speed, torque, loading, and mechanical design requirements. The project included gear design, shaft sizing, fatigue analysis, mechanical key design, bearing selection, and 3D CAD modeling. Engineering calculations were used throughout the design process to evaluate component performance, reliability, and factors of safety.
 
-The project included gear design, shaft sizing, fatigue analysis, mechanical key design, bearing selection, and 3D CAD modeling. Engineering calculations were used throughout the design process to evaluate component performance, reliability, and factors of safety.
+DESIGN REPORT:
+![Technical Report](MECH3000%20Gear%20Box%20Final%20Report.pdf)
+
+Gear Analysis Excel Program: 
+![Excel Calculation Program](Gear_Analysis_Program_DOME_3hp_%20FINAL.xlsx)
+
+---
+
+## Design Specifications
+
+| Parameter | Specification |
+|:---|:---|
+| Input Power | 3 HP |
+| Design Power | 4.5 HP |
+| Overload Factor | 1.5 |
+| Input Speed | 1000 RPM |
+| Output Speed | 666.67 RPM |
+| Gear Ratio | 1.5:1 |
+| Pinion Teeth | 24 |
+| Gear Teeth | 36 |
+| Required Bearing Life| 4000 hours |
+| Pressure Angle | 20° |
+| Gear Material | S45C Steel |
+| Shaft Material | AISI 1020 Cold Rolled Steel |
+| Overall Reliability | 90% |
+
+---
+
+## 1. CAD Design & Assembly
+
+SolidWorks was used to model the gearbox components and develop the final assembly. Individual components were designed and assembled to evaluate fit, alignment, and overall mechanical configuration.
+
+![Final Assembly Drawing](CAD%20Design/CAD%20Drawings/Gear%20Asemmbly%20CAD%20drawing.jpg)
+
+<details>
+<summary><strong>View Additional CAD Models</strong></summary>
+
+### Enclosure Components
+![Enclosure Components](CAD%20Design/CAD%20Drawings/Enclosure%20Cover%20CAD%20drawing.jpg)
+![Enclosure Components](CAD%20Design/CAD%20Drawings/Enclosure%20Base%20CAD%20drawing.jpg)
+
+### Input Shaft
+![Input Shaft](CAD%20Design/CAD%20Drawings/Input%20Shaft%20CAD%20drawing.jpg)
+
+### Output Shaft
+![Output Shaft](CAD%20Design/CAD%20Drawings/output%20Shaft%20CAD%20drawing.jpg)
+
+</details>
+
+---
+
+## 2. Design and Analysis
+
+The gearbox design was developed through a combination of theoretical calculations in Excel and finite element analysis (FEA) in SolidWorks. To establish the components dimensions, calculations were performed to evaluate loading conditions, stresses, and operating life. 
+
+### Overall Loading Analysis
+| Parameter | Input Shaft | Output Shaft |
+|:---|---:|---:|
+| Mean Design Torque (N·mm) | 32043.40 | 48065.10 |
+| Alternating Torque (N·mm) | 1602.17 | 2403.26 |
+| Maximum Torque (N·mm) | 33645.57 | 50468.36 |
+| Tangential Gear Force (N) | 890.09 | 890.09 |
+| Radial Separation Force (N) | 323.97 | 323.97 |
+| Resultant Gear Force (N) | 947.22 | 947.22 |
+| Maximum Bending Moment (N·mm) | 16872.34 | 16872.34 |
+
+<details>
+<summary><strong> Additional Design and Analysis</strong></summary>
+
+## Gear Design
+
+ ### Gear Specifications
+ | Parameter | Input Pinion | Output Gear |
+|:---|---:|---:|
+| Manufacturer | MISUMI | MISUMI |
+| Number of Teeth | 24 | 36 |
+| Module (mm) | 3 | 3 |
+| Diametral Pitch (teeth/mm) | 0.333 | 0.333 |
+| Pitch Diameter (mm) | 72 | 108 |
+| Outside Diameter (mm) | 78 | 114 |
+| Face Width (mm) | 30 | 30 |
+| Center Distance (mm) | 90 | 90 |
+| Material | S45C Steel | S45C Steel |
+
+### Gear Tooth Stress Analysis
+| Parameter | Input Pinion | Output Gear |
+|:---|---:|---:|
+| Bending Geometry Factor, J | 0.350 | 0.380 |
+| Calculated Tooth Bending Stress (MPa) | 42.20 | 38.98 |
+| AGMA Bending Stress Number (MPa) | 151.7 | 151.7 |
+| Calculated Contact Stress (MPa) | 482.5 | 483.2 |
+| AGMA Contact Stress Number (MPa) | 1172.1 | 1172.1 |
+| Bending Factor of Safety | 3.82 | 4.19 |
+| Contact Factor of Safety | 2.66 | 2.68 |
+
+
+## Mechanical Key Design
+
+### Mechanical Key Design Results
+| Parameter | Input Gear | Output Gear | Input Coupling | Output Coupling |
+|:---|---:|---:|---:|---:|
+| Shaft Diameter (mm) | 25 | 25 | 22 | 22 |
+| Key Width (mm) | 8 | 8 | 6 | 6 |
+| Key Height (mm) | 7 | 7 | 6 | 6 |
+| Keyseat Depth (mm) | 4 | 4 | 3.5 | 3.5 |
+| Minimum Length for Shear (mm) | 3.1 | 4.7 | 4.7 | 7.1 |
+| Minimum Length for Crushing (mm) | 4.1 | 6.2 | 5.5 | 8.2 |
+| Selected Key Length (mm) | 40 | 40 | 32 | 45 |
+
+
+## Shaft Design and Analysis
+
+### Static Yield Analysis
+| Parameter | Input Shaft | Output Shaft |
+|:---|---:|---:|
+| Minimum Required Diameter (mm) | 12.04 | 13.44 |
+| Static Factor of Safety at Gear Keyway | 17.90 | 12.87 |
+| Static Factor of Safety at Shoulder | 19.95 | 13.72 |
+| Static Factor of Safety at Coupling Keyway | 14.10 | 9.40 |
+| Minimum Static Factor of Safety | 14.10 | 9.40 |
+
+### Fatigue Failure Analysis
+| Parameter | Input Shaft | Output Shaft |
+|:---|---:|---:|
+| Unmodified Endurance Limit, S'e (MPa) | 234.4 | 234.4 |
+| Surface Factor, ka | 0.801 | 0.801 |
+| Size Factor, kb | 0.908 | 0.902 |
+| Load Factor, kc | 1.00 | 1.00 |
+| Temperature Factor, kd | 1.00 | 1.00 |
+| Reliability Factor, ke | 0.814 | 0.814 |
+| Modified Endurance Limit, Se (MPa) | 138.8 | 137.8 |
+| Minimum Required Diameter (mm) | 18.67 | 19.98 |
+| Fatigue Factor of Safety at Gear Keyway | 5.89 | 4.85 |
+| Fatigue Factor of Safety at Shoulder | 11.26 | 9.87 |
+| Fatigue Factor of Safety at Coupling Keyway | 6.51 | 4.43 |
+| Minimum Factor of Safety | 5.89 | 4.43 |
+
+### Shaft Stress Concentration Factors
+| Parameter | Gear Keyway | Shoulder | Coupling Keyway |
+|:---|---:|---:|---:|
+| Shaft Diameter (mm) | 25 | 25 | 22 |
+| Notch Radius (mm) | 0.381 | 1.00 | 0.381 |
+| Theoretical Bending Factor | 2.14 | 1.90 | 1.00 |
+| Theoretical Torsional Factor | 3.00 | 1.50 | 3.00 |
+| Fatigue Bending Factor | 1.633 | 1.602 | 1.000 |
+| Fatigue Torsional Factor | 2.251 | 1.365 | 2.251 |
+
+### Lateral Deflection Analysis
+| Parameter | Input Shaft | Output Shaft |
+|:---|---:|---:|
+| Applied Resultant Force (N) | 324 | 324 |
+| Maximum Positive X Displacement (mm) | 0.002367 | 0.002395 |
+
+### Natural Frequency and Critical Speed Analysis
+| Parameter | Input Shaft | Output Shaft |
+|:---|---:|---:|
+| Operating Speed (rpm) | 1000 | 666.67 |
+| First Bending Natural Frequency (Hz) | 4506.2 | 2392 |
+| Estimated Critical Speed (rpm) | 270372 | 143520 |
+| Operating Speed / Critical Speed (%) | 0.370 | 0.465 |
+  
+---
+
+
+
+## 6. Engineering Calculations
+
+Engineering calculations and supporting analysis were completed throughout the design process.
+
+<details>
+<summary><strong>View Calculation Files</strong></summary>
+
+See the [Calculations](Calculations/) folder for supporting engineering work.
+
+</details>
 
 
 ## Software & Engineering Skills
