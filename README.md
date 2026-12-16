@@ -1,6 +1,6 @@
 # Gearbox Design Project
 ### Mechanical Engineering | Machine Design | Wentworth Institute of Technology
-![Final Gearbox Assembly](Final-Design.jpg)
+![Final Gearbox Assembly](Final Design.jpg)
 
 ## Project Overview
 
