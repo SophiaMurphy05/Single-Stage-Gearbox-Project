@@ -94,6 +94,8 @@ The gearbox design was developed through a combination of theoretical calculatio
 <details>
 <summary><strong> Additional Design and Analysis</strong></summary>
 
+---
+
 <details>
 <summary><strong> Gear Design</strong></summary>
  
@@ -125,6 +127,8 @@ The gearbox design was developed through a combination of theoretical calculatio
 
 </details>
 
+---
+
 <details>
 <summary><strong> Mechanical Key Design </strong></summary>
  
@@ -142,6 +146,8 @@ The gearbox design was developed through a combination of theoretical calculatio
 | Selected Key Length (mm) | 40 | 40 | 32 | 45 |
 
 </details>
+
+---
 
 <details>
 <summary><strong> Shaft Design and Analysis </strong></summary>
@@ -197,19 +203,110 @@ The gearbox design was developed through a combination of theoretical calculatio
 | Estimated Critical Speed (rpm) | 270372 | 143520 |
 | Operating Speed / Critical Speed (%) | 0.370 | 0.465 |
 
+---
 
 <details>
 <summary><strong> SolidWorks FEA Analysis </strong></summary>
 
 ### Input Shaft Mesh Analysis
-![Input Shaft](Shaft%20FEA%20/Input%20Shaft%20Mesh.jpg)
+![Input Shaft](Shaft%20FEA/Input%20Shaft%20Mesh.jpg)
 
 ### Output Shaft Mesh Analysis
-![Output Shaft](Shaft%20FEA%20/Output%20Shaft%20Mesh.jpg)
+![Output Shaft](Shaft%20FEA/Output%20Shaft%20Mesh.jpg)
+
+### Input Shaft Von Misses
+![Input Shaft Von Misses](Shaft%20FEA/input%20von%20misses.jpg)
+
+### Output Shaft Von Misses
+![Output Shaft Von Misses](Shaft%20FEA/output%20von%20misses.jpg)
+
+### Input Shaft Factor of Saftey
+![Input FOS](Shaft%20FEA/input%20FOS.jpg)
+
+### Output Shaft Factor of Saftey
+![output FOS](Shaft%20FEA/Output%20FOS.jpg)
+
+### Input Shaft Lateral Deflection
+![input d](Shaft%20FEA/input%20deflection.jpg)
+
+### Output Shaft Lateral Deflection
+![input d](Shaft%20FEA/output%20deflection.jpg)
+
+### Input Shaft First Bending Mode
+![input bending](Shaft%20FEA/input%20bending.jpg)
+
+### Output Shaft First Bending Mode
+![output bending](Shaft%20FEA/ouput%20bending.jpg)
+</details>
+
+--- 
 
 </details>
 
+--- 
+
+<details>
+<summary><strong> Bearing Design </strong></summary>
+
+## Bearing Design
+
+### Bearing Analysis Results 
+| Parameter | Input Shaft | Output Shaft |
+|:---|---:|---:|
+| Maximum Bearing Reaction (N) | 592.01 | 592.01 |
+| Required Dynamic Load Rating (N) | 7560.06 | 6604.33 |
+| Catalog Dynamic Load Rating, NSK Cr (N) | 15400 | 15400 |
+
 </details>
+
+---
+
+<details>
+<summary><strong> Bolt Requirements and Analysis </strong></summary>
+ 
+## Bolt Requirements and Analysis
+
+### Bolt Requirements and Analysis
+| Parameter | Split Line Bolts | Bearing Cover Screws | Mounting Bolts |
+|:---|:---:|:---:|:---:|
+| Fastener (Class 8.8) | M8 x 90 + washer | M6 x 16 | M8 x 35 + nut + 2 washers |
+| Quantity | 6 | 16 | 4 |
+| Tightening Torque (N·m) | 25.5 | 10.5 | 25.5 |
+| External Load per Bolt (N) | 278 | 15 | 32 |
+| Load Factor of Safety | 126 | 537 | 578 |
+| Joint Separation Factor of Safety | 67 | 932 | 688 |
+| Fatigue Factor of Safety | 88 | 376 | 404 |
+| Result | OK | OK | OK |
+
+ </details>
+
+ ---
+
+<details>
+<summary><strong> Component Interface Analysis </strong></summary>
+ 
+ ## Component Interface Analysis
+
+ ### Dimensional Tolerances and Fits
+ | Feature | Dimension / Tolerance | Purpose |
+|:---|:---|:---|
+| Center Distance Between Shafts | 90 (+0.035/-0.00) mm | Gears mesh correctly without binding |
+| Shaft to Bearing | LN-2 fit | Required by the project; the bearing does not spin on the shaft |
+| Bearing Internal Clearance | C3 clearance (NSK 6205C3) | Satisfies the LN-2 fit |
+| Bearing to Housing | Clearance fit | Easy assembly and maintenance |
+| Gear to Shaft | Close fit plus a key | The key transmits the torque |
+
+### Manufacturer Part Number
+| Parameter | Manufacturer / Supplier | Part Number | Quantity |
+|:---|:---|:---|---:|
+| Input Pinion (24 teeth) | MISUMI | SSG3-24J25 | 1 |
+| Output Gear (36 teeth) | MISUMI | SSG3-36J25 | 1 |
+| Deep-Groove Ball Bearing | NSK | 6205C3 | 4 |
+
+ </details>
+ 
+
+ --- 
  
 </details>
 
