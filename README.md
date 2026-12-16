@@ -8,13 +8,30 @@ This project involved the design and engineering analysis of a mechanical gearbo
 
 The objective was to design a single stage spur gearbox intended for use in small agricultural equipment, capable of transmitting power between two shafts while meeting specified speed, torque, loading, and mechanical design requirements. The project included gear design, shaft sizing, fatigue analysis, mechanical key design, bearing selection, and 3D CAD modeling. Engineering calculations were used throughout the design process to evaluate component performance, reliability, and factors of safety.
 
-DESIGN REPORT:
+Read the full technical report here:
 ![Technical Report](MECH3000%20Gear%20Box%20Final%20Report.pdf)
 
-Gear Analysis Excel Program: 
+View the gearbox excel analysis program used for calculations: 
 ![Excel Calculation Program](Gear_Analysis_Program_DOME_3hp_%20FINAL.xlsx)
 
 ---
+
+## Technical Skills & Engineering Competencies
+- Mechanical Design
+- SolidWorks CAD modeling
+- SolidWorks finite element analysis (FEA)
+- Fatigue and Static Failure Analysis
+- Technical Drawings
+- Fatigue and stress analysis
+- Engineering Calculations
+- Microsoft Excel
+- Mechanical component selection
+- Technical Documentation
+- Collaborative Engineering Design
+
+## Project Team
+
+Team-based mechanical engineering design project completed at Wentworth Institute of Technology.
 
 ## Design Specifications
 
@@ -77,6 +94,9 @@ The gearbox design was developed through a combination of theoretical calculatio
 <details>
 <summary><strong> Additional Design and Analysis</strong></summary>
 
+<details>
+<summary><strong> Gear Design</strong></summary>
+ 
 ## Gear Design
 
  ### Gear Specifications
@@ -103,7 +123,11 @@ The gearbox design was developed through a combination of theoretical calculatio
 | Bending Factor of Safety | 3.82 | 4.19 |
 | Contact Factor of Safety | 2.66 | 2.68 |
 
+</details>
 
+<details>
+<summary><strong> Mechanical Key Design </strong></summary>
+ 
 ## Mechanical Key Design
 
 ### Mechanical Key Design Results
@@ -117,7 +141,11 @@ The gearbox design was developed through a combination of theoretical calculatio
 | Minimum Length for Crushing (mm) | 4.1 | 6.2 | 5.5 | 8.2 |
 | Selected Key Length (mm) | 40 | 40 | 32 | 45 |
 
+</details>
 
+<details>
+<summary><strong> Shaft Design and Analysis </strong></summary>
+ 
 ## Shaft Design and Analysis
 
 ### Static Yield Analysis
@@ -168,42 +196,20 @@ The gearbox design was developed through a combination of theoretical calculatio
 | First Bending Natural Frequency (Hz) | 4506.2 | 2392 |
 | Estimated Critical Speed (rpm) | 270372 | 143520 |
 | Operating Speed / Critical Speed (%) | 0.370 | 0.465 |
-  
----
 
-
-
-## 6. Engineering Calculations
-
-Engineering calculations and supporting analysis were completed throughout the design process.
 
 <details>
-<summary><strong>View Calculation Files</strong></summary>
+<summary><strong> SolidWorks FEA Analysis </strong></summary>
 
-See the [Calculations](Calculations/) folder for supporting engineering work.
+### Input Shaft Mesh Analysis
+![Input Shaft](Shaft%20FEA%20/Input%20Shaft%20Mesh.jpg)
+
+### Output Shaft Mesh Analysis
+![Output Shaft](Shaft%20FEA%20/Output%20Shaft%20Mesh.jpg)
 
 </details>
 
+</details>
+ 
+</details>
 
-## Software & Engineering Skills
-
-**Software**
-- SolidWorks
-- Microsoft Excel
-
-**Engineering Skills**
-- Mechanical Design
-- Gear Design and Analysis
-- Shaft Design
-- Fatigue and Static Failure Analysis
-- Mechanical Key Design
-- Bearing Selection
-- Engineering Drawings
-- Technical Documentation
-- Collaborative Engineering Design
-
----
-
-## Project Team
-
-Team-based mechanical engineering design project completed at Wentworth Institute of Technology.
