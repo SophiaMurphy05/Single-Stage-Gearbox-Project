@@ -12,7 +12,7 @@ Read the full technical report here:
 ![Technical Report](MECH3000%20Gear%20Box%20Final%20Report.pdf)
 
 View the gearbox excel analysis program used for calculations: 
-![Excel Calculation Program](Gear_Analysis_Program_DOME_3hp_%20FINAL.xlsx)
+[Excel Calculation Program](Gear_Analysis_Program_DOME_3hp%20FINAL.xlsx)
 
 ---
 
@@ -53,7 +53,7 @@ Team-based mechanical engineering design project completed at Wentworth Institut
 
 ---
 
-## 1. CAD Design & Assembly
+## CAD Design & Assembly
 
 SolidWorks was used to model the gearbox components and develop the final assembly. Individual components were designed and assembled to evaluate fit, alignment, and overall mechanical configuration.
 
@@ -76,7 +76,7 @@ SolidWorks was used to model the gearbox components and develop the final assemb
 
 ---
 
-## 2. Design and Analysis
+## Design and Analysis
 
 The gearbox design was developed through a combination of theoretical calculations in Excel and finite element analysis (FEA) in SolidWorks. To establish the components dimensions, calculations were performed to evaluate loading conditions, stresses, and operating life. 
 
@@ -309,4 +309,20 @@ The gearbox design was developed through a combination of theoretical calculatio
  --- 
  
 </details>
+
+---
+
+## Project Summary
+The final single stage gearbox was designed to transmit 3 HP at an input speed of 1000 RPM, providing a 1.5:1 speed reduction. The design incorporated AGMA gear analysis, shaft sizing, fatigue and static failure analysis, mechanical key design, bearing selection, and finite element analysis (FEA).
+
+The analysis confirmed that the selected gears, shafts, keys, and bearings met the required design factors of safety and operating conditions. FEA results demonstrated minimal shaft displacement under applied loading, while critical speed calculations indicated a low risk of rotational resonance. The output shaft experienced higher stresses due to increased transmitted torque, making it the more critical shaft in the design.
+
+Overall, the project combined theoretical calculations, CAD modeling, and simulation to develop a mechanically sound and manufacturable gearbox for small agricultural machinery. The final design prioritized component reliability, compatibility, and ease of maintenance.
+
+---
+
+## Reflection
+This project strengthened my understanding of mechanical design by allowing me to apply engineering concepts to a complete gearbox design. I strengthened my experience with SolidWorks, engineering calculations, and FEA while learning how individual component decisions affect overall system performance. Working through design iterations also improved my problem-solving, attention to detail, and ability to collaborate on a complex engineering project.
+
+
 
